@@ -15,8 +15,12 @@ export type Member = {
 
 const dentist: Localized<string> = { tr: "Diş Hekimi", en: "Dentist", de: "Zahnarzt" };
 
-const manager: Localized<string> = { tr: "Müdire", en: "Clinic Manager", de: "Klinikleitung" };
 const assistant: Localized<string> = { tr: "Diş Hekimi Asistanı", en: "Dental Assistant", de: "Zahnarzthelferin" };
+const assistantManager: Localized<string> = {
+  tr: "Diş Hekimi Asistanı / Müdire",
+  en: "Dental Assistant / Clinic Manager",
+  de: "Zahnarzthelferin / Klinikleitung",
+};
 const secretary: Localized<string> = { tr: "Sekreter", en: "Secretary", de: "Sekretärin" };
 const support: Localized<string> = { tr: "Yardımcı Personel", en: "Support Staff", de: "Hilfspersonal" };
 
@@ -54,7 +58,7 @@ export const team: Member[] = [
       de: "2003 in Çanakkale geboren. Die Schulausbildung am Naturwissenschaftlichen Gymnasium Biga İçdaş abgeschlossen. 2026 Abschluss an der Zahnmedizinischen Fakultät der Gesundheitswissenschaftlichen Universität Kütahya.",
     },
   },
-  { id: "sena-yigit", name: "Sena YİĞİT", photo: "/images/team/sena-yigit.webp", role: manager, compact: true },
+  { id: "sena-yigit", name: "Sena YİĞİT", photo: "/images/team/sena-yigit.webp", role: assistantManager, compact: true },
   { id: "fatma-candar", name: "Fatma CANDAR", photo: "/images/team/fatma-candar.webp", role: assistant, compact: true },
   { id: "reside-karakas", name: "Reşide KARAKAŞ", photo: "/images/team/reside-karakas.webp", role: secretary, compact: true },
   { id: "buket-balcioglu", name: "Buket BALCIOĞLU", photo: "/images/team/buket-balcioglu.webp", role: support, compact: true },

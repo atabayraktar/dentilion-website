@@ -24,9 +24,9 @@ export default function ClinicGallery({ locale }: { locale: Locale }) {
 
   return (
     <div className="mt-16 md:mt-24">
-      <div className="flex items-end justify-between gap-6">
+      <div className="flex flex-wrap items-end justify-between gap-x-3 gap-y-4">
         <h3 className="text-[clamp(1.5rem,2.8vw,2.5rem)]">{u.title}</h3>
-        <div className="flex gap-2">
+        <div className="ml-auto flex gap-2">
           <button type="button" onClick={() => scroll(-1)} aria-label={u.prev} className={nav}><ArrowIcon className="rotate-180" /></button>
           <button type="button" onClick={() => scroll(1)} aria-label={u.next} className={nav}><ArrowIcon /></button>
         </div>
